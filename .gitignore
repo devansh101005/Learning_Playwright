@@ -1,0 +1,10 @@
+# Dependencies
+node_modules/
+.github
+
+# Playwright generated files
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
